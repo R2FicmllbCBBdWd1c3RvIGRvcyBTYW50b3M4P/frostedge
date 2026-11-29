@@ -1,0 +1,13 @@
+{
+  "name": "frostedge-private",
+  "version": "1.0.0",
+  "description": "Private repo",
+  "main": "obfuscator.js",
+  "dependencies": {
+    "@babel/generator": "^7.23.6",
+    "@babel/parser": "^7.23.6",
+    "@babel/traverse": "^7.23.6",
+    "@babel/types": "^7.23.6",
+    "yaml": "^2.3.4"
+  }
+}
