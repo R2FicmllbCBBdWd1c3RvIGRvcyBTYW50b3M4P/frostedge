@@ -1,4 +1,3 @@
-# -------- All routes: origin isolation, no caching, no indexing --------
 /*
   Cross-Origin-Opener-Policy: same-origin-allow-popups
   Cross-Origin-Embedder-Policy: unsafe-none
@@ -12,8 +11,7 @@
   X-DNS-Prefetch-Control: off
   X-Download-Options: noopen
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
-  Permissions-Policy: accelerometer=(), ambient-light-sensor=(), attribution-reporting=(), autoplay=(self "https://www.youtube.com" "https://player.vimeo.com"), bluetooth=(), browsing-topics=(), camera=(), clipboard-read=(), clipboard-write=(self), compute-pressure=(), cross-origin-isolated=(self), display-capture=(), document-domain=(), encrypted-media=(self "https://www.youtube.com" "https://player.vimeo.com"), execution-while-not-rendered=(), execution-while-out-of-viewport=(), fenced-frame=(), fullscreen=(self "https://www.youtube.com" "https://player.vimeo.com"), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(self "https://accounts.google.com"), idle-detection=(), interest-cohort=(), join-ad-interest-group=(), keyboard-map=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), navigation-override=(), otp-credentials=(self "https://accounts.google.com"), payment=(), picture-in-picture=(self "https://www.youtube.com" "https://player.vimeo.com"), private-aggregation=(), publickey-credentials-get=(self), run-ad-auction=(), screen-wake-lock=(), serial=(), shared-storage=(), shared-storage-select-url=(), speaker-selection=(), storage-access=(self), sync-script=(), sync-xhr=(), unload=(), usb=(), vertical-scroll=(), web-share=(), window-management=(), xr-spatial-tracking=()
-  Feature-Policy: accelerometer 'none'; ambient-light-sensor 'none'; autoplay 'self'; camera 'none'; display-capture 'none'; document-domain 'none'; encrypted-media 'self'; fullscreen 'self'; geolocation 'none'; gyroscope 'none'; magnetometer 'none'; microphone 'none'; midi 'none'; payment 'none'; picture-in-picture 'self'; publickey-credentials-get 'self'; serial 'none'; sync-xhr 'none'; usb 'none'; xr-spatial-tracking 'none'
+  Permissions-Policy: accelerometer=(), autoplay=(self "https://www.youtube.com" "https://player.vimeo.com"), camera=(), clipboard-read=(), clipboard-write=(self), display-capture=(), encrypted-media=(self "https://www.youtube.com" "https://player.vimeo.com"), fullscreen=(self "https://www.youtube.com" "https://player.vimeo.com"), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(self "https://www.youtube.com" "https://player.vimeo.com"), publickey-credentials-get=(self), screen-wake-lock=(), usb=(), xr-spatial-tracking=()
   Content-Security-Policy: default-src 'none'; script-src 'self' blob: https://accounts.google.com https://accounts.googleusercontent.com; style-src 'self' 'unsafe-inline' https://accounts.google.com; img-src 'self' data: https://accounts.google.com https://*.googleusercontent.com; font-src 'self' data:; connect-src 'self' https://accounts.google.com https://accounts.googleusercontent.com https://www.googleapis.com https://frostedge-gate.mamaetata216.workers.dev wss://frostedge-gate.mamaetata216.workers.dev; media-src 'self' https://frostedge-gate.mamaetata216.workers.dev; frame-src https://accounts.google.com https://accounts.googleusercontent.com https://www.youtube.com https://player.vimeo.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
   Cache-Control: no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0, s-maxage=0
   CDN-Cache-Control: no-store
@@ -25,13 +23,11 @@
   X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex, nocache, notranslate
   Content-Type: text/html; charset=utf-8
 
-# -------- JS: same as above plus explicit JS content type --------
 /*.js
   Content-Type: application/javascript; charset=utf-8
   Cache-Control: private, no-store, no-cache, max-age=0, must-revalidate
   Cross-Origin-Resource-Policy: same-origin
 
-# -------- HTML: no-store + CSP header only (meta CSP ignored for frame-ancestors) --------
 /*.html
   Content-Type: text/html; charset=utf-8
   Cache-Control: private, no-store, no-cache, max-age=0, must-revalidate
